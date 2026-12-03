@@ -1,26 +1,29 @@
 {
-    "version":  "1.1.19",
-    "rbz":  "https://raw.githubusercontent.com/marketergon-bit/dinamics3d-updates/main/dinamics_swap_1.1.19.rbz",
-    "sha256":  "6b8754baa7c2162b2fd08a9ac662167be9a74113de1fba6b55f7129736f62e70",
+    "version":  "1.1.20",
+    "rbz":  "https://raw.githubusercontent.com/marketergon-bit/dinamics3d-updates/main/dinamics_swap_1.1.20.rbz",
+    "sha256":  "e214adf5cb2175bcce5b100d3de1c53777a203dbdf9969d72671f8a980337f24",
     "min_sketchup":  21,
     "notes":  {
                   "es":  [
-                             "Constructor Personalizado: cajoneras y puertas en el hueco que elijas.",
-                             "Aviso antes de reemplazar un mueble con divisores, repisas o cajones.",
-                             "En muebles bajos, la manija de la puerta queda arriba.",
-                             "Ventana de actualización corregida y menú «Buscar actualizaciones»."
+                             "Los zócalos (rectos y en L) se colocan debajo del mueble y lo levantan si no tenía zócalo.",
+                             "Las piezas que quedarían fuera del mueble ya no se insertan.",
+                             "Las puertas de esquinero van solas al hueco del esquinero.",
+                             "Nuevo botón «Marcas de montaje»: marcá una vez dónde se atornilla un accesorio (basurero, correderas…) y el plugin lo marca en los paneles con sus medidas, arma una hoja para el taller (PDF) y un archivo DXF para CNC.",
+                             "Un zócalo recto ya no se puede cambiar por uno en L con «Reemplazar» (ni al revés)."
                          ],
                   "en":  [
-                             "Custom Builder: drawer units and doors go in the space you choose.",
-                             "Warning before replacing a cabinet with dividers, shelves or drawers.",
-                             "On base cabinets, door handles now sit at the top.",
-                             "Fixed update window and new \"Check for updates\" menu."
+                             "Plinths (straight and L-shaped) now go under the cabinet and raise it if it had none.",
+                             "Pieces that would end up outside the cabinet are no longer inserted.",
+                             "Corner doors go straight into the corner cabinet opening.",
+                             "New «Assembly marks» button: mark once where an accessory (bin, slides…) is screwed and the plugin marks it on the panels with measurements, builds a workshop sheet (PDF) and a DXF file for CNC.",
+                             "A straight plinth can no longer be swapped for an L plinth with «Replace» (or the other way round)."
                          ],
                   "pt":  [
-                             "Construtor Personalizado: gaveteiros e portas no vão que você escolher.",
-                             "Aviso antes de substituir um móvel com divisórias, prateleiras ou gavetas.",
-                             "Em móveis baixos, o puxador da porta fica em cima.",
-                             "Janela de atualização corrigida e novo menu «Procurar atualizações»."
+                             "Os rodapés (retos e em L) vão debaixo do móvel e o levantam se não tinha rodapé.",
+                             "Peças que ficariam fora do móvel já não são inseridas.",
+                             "As portas de canto vão direto ao vão do móvel de canto.",
+                             "Novo botão «Marcações de montagem»: marque uma vez onde um acessório (lixeira, corrediças…) é parafusado e o plugin o marca nos painéis com as medidas, monta uma folha para a oficina (PDF) e um arquivo DXF para CNC.",
+                             "Um rodapé reto já não pode ser trocado por um em L com «Substituir» (nem o contrário)."
                          ]
               }
 }
