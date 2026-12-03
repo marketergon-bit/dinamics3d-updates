@@ -1,29 +1,26 @@
 {
-  "version": "1.1.18",
-  "rbz": "https://raw.githubusercontent.com/marketergon-bit/dinamics3d-updates/main/dinamics_swap_1.1.18.rbz",
-  "sha256": "0a569d695517a0b8eddae3bb25e84497af7034c9fde7478f9613fd30e517d3ec",
-  "min_sketchup": 21,
-  "notes": {
-    "es": [
-      "Corrige el error al insertar bloques en SketchUp 2021, 2022 y 2023.",
-      "El inicio de sesión responde más rápido y ya no queda en «Verificando…».",
-      "Nuevo menú «Insertar en el espacio»: elegís en qué hueco del módulo va la pieza.",
-      "Nuevo selector de unidad (mm, cm o pulgadas) y nuevo bloque «Hueco» con proyectos base.",
-      "Más estable en Mac y en SketchUp 2021 a 2023."
-    ],
-    "en": [
-      "Fixes the error when inserting blocks in SketchUp 2021, 2022 and 2023.",
-      "Sign-in is faster and no longer gets stuck on \"Verifying…\".",
-      "New \"Insert in space\" menu: choose which gap of the module the piece goes in.",
-      "New unit selector (mm, cm or inches) and new \"Gap\" block with base projects.",
-      "More stable on Mac and in SketchUp 2021 to 2023."
-    ],
-    "pt": [
-      "Corrige o erro ao inserir blocos no SketchUp 2021, 2022 e 2023.",
-      "O login responde mais rápido e não fica mais preso em «Verificando…».",
-      "Novo menu «Inserir no espaço»: você escolhe em qual vão do módulo vai a peça.",
-      "Novo seletor de unidade (mm, cm ou polegadas) e novo bloco «Vão» com projetos base.",
-      "Mais estável no Mac e no SketchUp 2021 a 2023."
-    ]
-  }
+    "version":  "1.1.19",
+    "rbz":  "https://raw.githubusercontent.com/marketergon-bit/dinamics3d-updates/main/dinamics_swap_1.1.19.rbz",
+    "sha256":  "6b8754baa7c2162b2fd08a9ac662167be9a74113de1fba6b55f7129736f62e70",
+    "min_sketchup":  21,
+    "notes":  {
+                  "es":  [
+                             "Constructor Personalizado: cajoneras y puertas en el hueco que elijas.",
+                             "Aviso antes de reemplazar un mueble con divisores, repisas o cajones.",
+                             "En muebles bajos, la manija de la puerta queda arriba.",
+                             "Ventana de actualización corregida y menú «Buscar actualizaciones»."
+                         ],
+                  "en":  [
+                             "Custom Builder: drawer units and doors go in the space you choose.",
+                             "Warning before replacing a cabinet with dividers, shelves or drawers.",
+                             "On base cabinets, door handles now sit at the top.",
+                             "Fixed update window and new \"Check for updates\" menu."
+                         ],
+                  "pt":  [
+                             "Construtor Personalizado: gaveteiros e portas no vão que você escolher.",
+                             "Aviso antes de substituir um móvel com divisórias, prateleiras ou gavetas.",
+                             "Em móveis baixos, o puxador da porta fica em cima.",
+                             "Janela de atualização corrigida e novo menu «Procurar atualizações»."
+                         ]
+              }
 }
