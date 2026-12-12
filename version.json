@@ -1,10 +1,11 @@
 {
-    "version":  "1.1.21",
-    "rbz":  "https://raw.githubusercontent.com/marketergon-bit/dinamics3d-updates/main/dinamics_swap_1.1.21.rbz",
-    "sha256":  "9982fecb00f39eabc95e7ecd4ee4e2f163bb2c457672b86ec26dd7caa7e1eb26",
+    "version":  "1.1.22",
+    "rbz":  "https://raw.githubusercontent.com/marketergon-bit/dinamics3d-updates/main/dinamics_swap_1.1.22.rbz",
+    "sha256":  "6ecd0aa49785b8baaedbca47e0f1c9670094d4de10ea2d4f9134d7b11def245d",
     "min_sketchup":  21,
     "notes":  {
                   "es":  [
+                             "Preparado para la nueva prueba gratis de 7 días. Si ya tenés tu licencia, para vos no cambia nada.",
                              "En la ventana de medidas («Opciones de componentes») hay una sección nueva, «Etiquetas»: prendé y apagá tiradores, líneas de apertura, cajas de ayuda, marcas de montaje y más, y pasá con un clic de «Vista» a «Despiece» (OpenCutList).",
                              "La pestaña «Reemplazables» ahora se llama «C.Personalizado» (Constructor personalizado).",
                              "Los zócalos (rectos y en L) se colocan debajo del mueble y lo levantan si no tenía zócalo.",
@@ -14,6 +15,7 @@
                              "Un zócalo recto ya no se puede cambiar por uno en L con «Reemplazar» (ni al revés)."
                          ],
                   "en":  [
+                             "Ready for the new 7-day free trial. If you already have your license, nothing changes for you.",
                              "The measurements window («Component options») has a new «Tags» section: turn handles, opening lines, helper boxes, assembly marks and more on or off, and switch between «View» and «Cut list» (OpenCutList) with one click.",
                              "The «Replaceables» tab is now called «Custom builder».",
                              "Plinths (straight and L-shaped) now go under the cabinet and raise it if it had none.",
@@ -23,6 +25,7 @@
                              "A straight plinth can no longer be swapped for an L plinth with «Replace» (or the other way round)."
                          ],
                   "pt":  [
+                             "Preparado para o novo teste grátis de 7 dias. Se você já tem sua licença, nada muda para você.",
                              "Na janela de medidas («Opções de componentes») há uma seção nova, «Etiquetas»: ligue e desligue puxadores, linhas de abertura, caixas de apoio, marcações de montagem e mais, e passe de «Vista» para «Plano de corte» (OpenCutList) com um clique.",
                              "A aba «Substituíveis» agora se chama «C.Personalizado» (Construtor personalizado).",
                              "Os rodapés (retos e em L) vão debaixo do móvel e o levantam se não tinha rodapé.",
