@@ -1,38 +1,23 @@
 {
-    "version":  "1.1.22",
-    "rbz":  "https://raw.githubusercontent.com/marketergon-bit/dinamics3d-updates/main/dinamics_swap_1.1.22.rbz",
-    "sha256":  "6ecd0aa49785b8baaedbca47e0f1c9670094d4de10ea2d4f9134d7b11def245d",
+    "version":  "1.1.23",
+    "rbz":  "https://raw.githubusercontent.com/marketergon-bit/dinamics3d-updates/main/dinamics_swap_1.1.23.rbz",
+    "sha256":  "1d96f1de829245b100c047a02ca65e9b026fa3d717e0d05a6a7e75cee97afdf8",
     "min_sketchup":  21,
     "notes":  {
                   "es":  [
-                             "Preparado para la nueva prueba gratis de 7 días. Si ya tenés tu licencia, para vos no cambia nada.",
-                             "En la ventana de medidas («Opciones de componentes») hay una sección nueva, «Etiquetas»: prendé y apagá tiradores, líneas de apertura, cajas de ayuda, marcas de montaje y más, y pasá con un clic de «Vista» a «Despiece» (OpenCutList).",
-                             "La pestaña «Reemplazables» ahora se llama «C.Personalizado» (Constructor personalizado).",
-                             "Los zócalos (rectos y en L) se colocan debajo del mueble y lo levantan si no tenía zócalo.",
-                             "Las piezas que quedarían fuera del mueble ya no se insertan.",
-                             "Las puertas de esquinero van solas al hueco del esquinero.",
-                             "Nuevo botón «Marcas de montaje»: marcá una vez dónde se atornilla un accesorio (basurero, correderas…) y el plugin lo marca en los paneles con sus medidas, arma una hoja para el taller (PDF) y un archivo DXF para CNC.",
-                             "Un zócalo recto ya no se puede cambiar por uno en L con «Reemplazar» (ni al revés)."
+                             "La ventana «Opciones de componentes» ahora se traduce al idioma elegido (portugués o inglés), también las opciones de cada bloque, y cambia al instante cuando cambiás el idioma.",
+                             "C.Personalizado: el botón de puertas pregunta siempre en qué espacio poner la puerta (de 1 o 2 hojas). Si ese espacio ya tenía una puerta puesta, se cambia por la nueva.",
+                             "El botón «+» ya no pregunta el espacio: las piezas sueltas se arrastran y las piezas de espacio van directo a su espacio del módulo seleccionado. Para elegir otro espacio usá «Insertar en el espacio»."
                          ],
                   "en":  [
-                             "Ready for the new 7-day free trial. If you already have your license, nothing changes for you.",
-                             "The measurements window («Component options») has a new «Tags» section: turn handles, opening lines, helper boxes, assembly marks and more on or off, and switch between «View» and «Cut list» (OpenCutList) with one click.",
-                             "The «Replaceables» tab is now called «Custom builder».",
-                             "Plinths (straight and L-shaped) now go under the cabinet and raise it if it had none.",
-                             "Pieces that would end up outside the cabinet are no longer inserted.",
-                             "Corner doors go straight into the corner cabinet opening.",
-                             "New «Assembly marks» button: mark once where an accessory (bin, slides…) is screwed and the plugin marks it on the panels with measurements, builds a workshop sheet (PDF) and a DXF file for CNC.",
-                             "A straight plinth can no longer be swapped for an L plinth with «Replace» (or the other way round)."
+                             "The «Component options» window is now translated into the chosen language (Portuguese or English), including each block\u0027s options, and switches instantly when you change the language.",
+                             "Custom builder: the doors button always asks which space to put the door in (1 or 2 leaves). If that space already had a door, it is replaced by the new one.",
+                             "The «+» button no longer asks for the space: loose pieces are dragged and space pieces go straight into their own space of the selected module. To choose another space, use «Insert in the space»."
                          ],
                   "pt":  [
-                             "Preparado para o novo teste grátis de 7 dias. Se você já tem sua licença, nada muda para você.",
-                             "Na janela de medidas («Opções de componentes») há uma seção nova, «Etiquetas»: ligue e desligue puxadores, linhas de abertura, caixas de apoio, marcações de montagem e mais, e passe de «Vista» para «Plano de corte» (OpenCutList) com um clique.",
-                             "A aba «Substituíveis» agora se chama «C.Personalizado» (Construtor personalizado).",
-                             "Os rodapés (retos e em L) vão debaixo do móvel e o levantam se não tinha rodapé.",
-                             "Peças que ficariam fora do móvel já não são inseridas.",
-                             "As portas de canto vão direto ao vão do móvel de canto.",
-                             "Novo botão «Marcações de montagem»: marque uma vez onde um acessório (lixeira, corrediças…) é parafusado e o plugin o marca nos painéis com as medidas, monta uma folha para a oficina (PDF) e um arquivo DXF para CNC.",
-                             "Um rodapé reto já não pode ser trocado por um em L com «Substituir» (nem o contrário)."
+                             "A janela «Opções de componentes» agora é traduzida para o idioma escolhido (português ou inglês), inclusive as opções de cada bloco, e muda na hora quando você troca o idioma.",
+                             "C.Personalizado: o botão de portas sempre pergunta em qual espaço colocar a porta (de 1 ou 2 folhas). Se esse espaço já tinha uma porta, ela é trocada pela nova.",
+                             "O botão «+» não pergunta mais o espaço: as peças soltas são arrastadas e as peças de espaço vão direto para o seu espaço do módulo selecionado. Para escolher outro espaço, use «Inserir no espaço»."
                          ]
               }
 }
