@@ -1,20 +1,29 @@
 {
-    "version":  "1.1.23",
-    "rbz":  "https://raw.githubusercontent.com/marketergon-bit/dinamics3d-updates/main/dinamics_swap_1.1.23.rbz",
-    "sha256":  "1d96f1de829245b100c047a02ca65e9b026fa3d717e0d05a6a7e75cee97afdf8",
+    "version":  "1.1.24",
+    "rbz":  "https://raw.githubusercontent.com/marketergon-bit/dinamics3d-updates/main/dinamics_swap_1.1.24.rbz",
+    "sha256":  "6b7fd02b4258ee4ea78be1e00f9311aff3f0bc55a019f671d67b58ffb58618a3",
     "min_sketchup":  21,
     "notes":  {
                   "es":  [
+                             "Arreglado: al poner la misma tapa o puerta en varios espacios del mueble, la segunda quedaba encima del primer espacio. Ahora cada una va al espacio que elegiste.",
+                             "Esquinero DIAMANTE (MTA25): ahora se le puede poner una puerta recta de «ESPACIO 1» (PUA01, PUA06…): va sola al frente en diagonal, del ancho justo, y sigue al mueble si le cambiás la medida. En los demás muebles las puertas funcionan igual que antes.",
+                             "Marcas de montaje: ahora también podés marcar los puntos directo en un mueble (por ejemplo, los agujeros de las correderas en los laterales): seleccioná el mueble, «Definir anclajes», hacé clic en las caras de los paneles y Enter. Las marcas salen en esos paneles, en la hoja para el taller y en el DXF. Los clics repetidos en el mismo punto ya no duplican marcas, y las marcas se calculan más rápido en modelos grandes.",
                              "La ventana «Opciones de componentes» ahora se traduce al idioma elegido (portugués o inglés), también las opciones de cada bloque, y cambia al instante cuando cambiás el idioma.",
                              "C.Personalizado: el botón de puertas pregunta siempre en qué espacio poner la puerta (de 1 o 2 hojas). Si ese espacio ya tenía una puerta puesta, se cambia por la nueva.",
                              "El botón «+» ya no pregunta el espacio: las piezas sueltas se arrastran y las piezas de espacio van directo a su espacio del módulo seleccionado. Para elegir otro espacio usá «Insertar en el espacio»."
                          ],
                   "en":  [
+                             "Fixed: when you put the same front or door in several spaces of a cabinet, the second one ended up on top of the first space. Now each one goes to the space you chose.",
+                             "DIAMOND corner cabinet (MTA25): you can now put a straight «ESPACIO 1» door on it (PUA01, PUA06…): it goes to the diagonal front by itself, at the right width, and follows the cabinet if you resize it. On other cabinets doors work as before.",
+                             "Assembly marks: you can now mark points directly on a cabinet (for example, the drawer slide holes on the side panels): select the cabinet, «Define anchors», click the panel faces and press Enter. The marks appear on those panels, on the workshop sheet and in the DXF. Repeated clicks on the same point no longer duplicate marks, and marks are calculated faster in large models.",
                              "The «Component options» window is now translated into the chosen language (Portuguese or English), including each block\u0027s options, and switches instantly when you change the language.",
                              "Custom builder: the doors button always asks which space to put the door in (1 or 2 leaves). If that space already had a door, it is replaced by the new one.",
                              "The «+» button no longer asks for the space: loose pieces are dragged and space pieces go straight into their own space of the selected module. To choose another space, use «Insert in the space»."
                          ],
                   "pt":  [
+                             "Corrigido: ao colocar a mesma frente ou porta em vários espaços do móvel, a segunda ficava em cima do primeiro espaço. Agora cada uma vai para o espaço que você escolheu.",
+                             "Canto DIAMANTE (MTA25): agora dá para colocar uma porta reta de «ESPACIO 1» (PUA01, PUA06…): ela vai sozinha para a frente na diagonal, na largura certa, e acompanha o móvel se você mudar a medida. Nos outros móveis as portas funcionam como antes.",
+                             "Marcações de montagem: agora você também pode marcar os pontos direto em um móvel (por exemplo, os furos das corrediças nas laterais): selecione o móvel, «Definir fixações», clique nas faces dos painéis e Enter. As marcas aparecem nesses painéis, na folha para a oficina e no DXF. Cliques repetidos no mesmo ponto não duplicam mais as marcas, e as marcas são calculadas mais rápido em modelos grandes.",
                              "A janela «Opções de componentes» agora é traduzida para o idioma escolhido (português ou inglês), inclusive as opções de cada bloco, e muda na hora quando você troca o idioma.",
                              "C.Personalizado: o botão de portas sempre pergunta em qual espaço colocar a porta (de 1 ou 2 folhas). Se esse espaço já tinha uma porta, ela é trocada pela nova.",
                              "O botão «+» não pergunta mais o espaço: as peças soltas são arrastadas e as peças de espaço vão direto para o seu espaço do módulo selecionado. Para escolher outro espaço, use «Inserir no espaço»."
